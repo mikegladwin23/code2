@@ -1,0 +1,3 @@
+ID,Market,ProductType,Currency,Product,Month,ClipSize,MaxPos,ContractsTradeStart,NoEntryEODStart,GoFlatTime,TickSize,TickValue,TradeDelay,commision,MaxPnLPerTrade,DayMaxProfit,DayMaxLoss
+277,CME,Future,USD,MGC,Jun-26,1,1,02 00 00 ,21 30 00 ,21 55 00,0.1,1,20,0.5,80,4000,500
+2,CME,Future,USD,MNQ,Jun-26,1,1,14 00 00,21 30 00 ,21 55 00,0.25,0.5,20,0.52,80,4000,500

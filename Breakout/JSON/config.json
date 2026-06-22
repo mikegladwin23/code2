@@ -1,0 +1,26 @@
+{
+    "SelectedMarket": "MGC",
+    "Month": "Jul26",
+    "TickSize": 0.1,
+    "TickValue": 1.0,
+    "Strategy": {
+        "BreakoutLookbackMinutes": 258
+    },
+    "Execution": {
+        "ProfitTargetTicks": 578,
+        "TrailingStopTicks": 321,
+        "HardStopTicks": 165,
+        "EntryCooldownMinutes": 57
+    },
+    "Bands": {
+        "Band1_Min": 0.0,
+        "Band1_Max": 1.5,
+        "Band2_Min": 1.5,
+        "Band2_Max": 3.0,
+        "Band3_Min": 3.0,
+        "Band3_Max": 4.5,
+        "Band4_Min": 4.5,
+        "Band4_Max": 6.0,
+        "Band5_Min": 5.054252972235217
+    }
+}

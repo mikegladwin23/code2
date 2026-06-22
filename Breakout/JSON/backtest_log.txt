@@ -1,0 +1,26 @@
+=== MECORA ENGINE SYSTEM BACKTEST LOG ===
+Initializing backtest processing run...
+Configurations Loaded -> Asset: MGC | Threshold: 2
+
+Processing Data File Path: C:\Paraquet\Converted Data 01 Mar 26 to 15 Apr 26\MarketTaSData_2025-01-15\OHLC_Merged_MGC Jun26.parquet
+
+--- Raw Pre-calculated Rows Discovered for 2025-01-15 ---
+             time minute_key    open    high     low   close
+39  00.00.10.8338      00.00  2691.9  2691.9  2691.9  2691.9
+40  00.00.10.8341      00.00  2691.9  2691.9  2691.9  2691.9
+60  00.00.20.3824      00.00  2691.9  2691.9  2691.9  2691.9
+63  00.00.20.5461      00.00  2691.9  2691.9  2691.9  2691.9
+65  00.00.20.8460      00.00  2691.8  2691.8  2691.8  2691.8
+
+--- Gravity Formula Array Trace (First 10 Bars) ---
+     High     Low   Close  Range  BCP  BCP_Mean  Gravity
+0  2691.8  2691.8  2691.8    0.0  0.5       NaN      NaN
+1  2692.1  2692.1  2692.1    0.0  0.5       NaN      NaN
+2  2691.6  2691.6  2691.6    0.0  0.5       NaN      NaN
+3  2691.8  2691.8  2691.8    0.0  0.5       NaN      NaN
+4  2691.4  2691.4  2691.4    0.0  0.5       0.5      0.0
+5  2691.5  2691.5  2691.5    0.0  0.5       0.5      0.0
+6  2691.9  2691.9  2691.9    0.0  0.5       0.5      0.0
+7  2692.1  2692.1  2692.1    0.0  0.5       0.5      0.0
+8  2691.9  2691.9  2691.9    0.0  0.5       0.5      0.0
+9  2691.6  2691.6  2691.6    0.0  0.5       0.5      0.0

@@ -1,0 +1,2 @@
+TradeID,Day,PositionType,EntryTime,EntryPrice,EntryThreshold,ExitTime,ExitPrice,RealizedTicks,NetPnL_USD,ExitType
+1,15/03/2026,LONG,22.01.11,5021.4,5021.3,22.01.12,5016.2,-51.99999999999818,-52.49999999999818,HARD_STOP

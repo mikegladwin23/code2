@@ -1,0 +1,33 @@
+{
+    "BreakoutLookbackMinutes": {
+        "min": 100,
+        "max": 400,
+        "default": 258
+    },
+    "ProfitTargetTicks": {
+        "min": 400,
+        "max": 1000,
+        "default": 578
+    },
+    "TrailingStopTicks": {
+        "min": 250,
+        "max": 600,
+        "default": 321
+    },
+    "HardStopTicks": {
+        "min": 100,
+        "max": 250,
+        "default": 165
+    },
+    "EntryCooldownMinutes": {
+        "min": 30,
+        "max": 60,
+        "default": 57
+    },
+    "Band5_Min": {
+        "min": 2.0,
+        "max": 8.0,
+        "default": 5.054252972235217
+    },
+    "Trials": 3000
+}

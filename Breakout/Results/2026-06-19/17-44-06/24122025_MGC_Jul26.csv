@@ -1,0 +1,2 @@
+TradeID,Day,PositionType,EntryTime,EntryPrice,EntryThreshold,ExitTime,ExitPrice,RealizedTicks,NetPnL_USD,ExitType
+1,24/12/2025,SHORT,02.56.00,4529.1,4529.1,02.56.08,4530.9,-17.999999999992724,-18.499999999992724,HARD_STOP

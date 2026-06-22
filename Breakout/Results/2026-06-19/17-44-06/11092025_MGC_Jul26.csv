@@ -1,0 +1,2 @@
+TradeID,Day,PositionType,EntryTime,EntryPrice,EntryThreshold,ExitTime,ExitPrice,RealizedTicks,NetPnL_USD,ExitType
+1,11/09/2025,LONG,13.31.21,3673.8,3673.8,13.31.25,3673.0,-8.000000000001819,-8.500000000001819,TRAILING_STOP

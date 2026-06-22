@@ -1,0 +1,2 @@
+TradeID,Day,PositionType,EntryTime,EntryPrice,EntryThreshold,ExitTime,ExitPrice,RealizedTicks,NetPnL_USD,ExitType
+1,02/06/2026,SHORT,02.51.26,4497.3,4497.3,02.51.54,4495.3,20.0,19.5,TRAILING_STOP
